@@ -1,11 +1,5 @@
-<pre><code>```mermaid
-graph TD
-    A[Identify User Need] --> B[Define Hypothesis]
-    B --> C[Build MVP]
-    C --> D[Test with Users]
-    D --> E[Analyze Results]
-    E --> F{Valid?}
-    F -- Yes --> G[Scale Feature]
-    F -- No --> H[Revise or Discard]
-    H --> B
-```</code></pre>
+There are countless goal-setting frameworks teams can choose from. In my experience, what matters most isn’t the framework, it’s the followthrough. Too often, process is implemented at the expense of progress. What teams really need is alignment, commitment, and a willingness to learn. If a process isn’t working, change it.
+
+This framework is meant to serve as a high-level overview of how organizations can approach goal setting and product development. It emphasizes clarity, accountability, and adaptability over rigid structure.
+
+<img width="2446" alt="goal setting workflow" src="https://github.com/user-attachments/assets/481b082d-48bd-4e9f-9f9a-5468b554a941" />
