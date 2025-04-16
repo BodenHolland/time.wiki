@@ -1,4 +1,4 @@
-# How I build product, lead teams, and ship meaningful work
+## How I build products, lead teams, and ship meaningful work
 
 ## Overview
 
